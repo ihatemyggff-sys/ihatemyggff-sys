@@ -6,6 +6,12 @@ My role was to define where owner approval belongs and how to check failure case
 
 The local application connects orders, inventory and production. A shared set of transition rules determines which steps are allowed. The owner can review proposals before they change business records.
 
+## Technical design
+
+The local release candidate uses Python/FastAPI, Pydantic, SQLAlchemy and Alembic on the API side, and React, TypeScript and Vite on the front end. The test tools declared in its dependency files include pytest, Vitest and Playwright.
+
+Workflow transitions are expressed as a mapping from entity and current state to allowed next states. This makes invalid jumps explicit rather than relying on an assistant's interpretation. The static check enumerated the allowed rules and checked that every destination is a defined state. This is separate from checking API mutations and browser behavior.
+
 ### Reading the order rules
 
 | Starting point | Requested next step | Rule |
