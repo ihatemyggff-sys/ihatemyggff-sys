@@ -19,7 +19,7 @@ The aim is to keep a long-running engineering task under control from planning t
 
 *Actual local laboratory screenshot, with synthetic QA states; not live production telemetry.*
 
-[**Architecture & engineering case →**](cases/engineering-harness.md) · [**Watch the visual demo (63 s) →**](cases/media/harness-verification-demo.webm) · [**Open real-agent benchmark →**](https://github.com/ihatemyggff-sys/agent-output-verification/tree/main/benchmark)
+[**Run the extracted Harness V4 Guard →**](https://github.com/ihatemyggff-sys/agent-output-verification/tree/main/harness-guard) · [**Architecture & engineering case →**](cases/engineering-harness.md) · [**Watch the visual demo (63 s) →**](cases/media/harness-verification-demo.webm) · [**Open real-agent benchmark →**](https://github.com/ihatemyggff-sys/agent-output-verification/tree/main/benchmark)
 
 ### How the system fits together
 
@@ -47,7 +47,7 @@ flowchart LR
 
 *Conceptual architecture of the private system; the diagram is not a promise that every pathway has been certified.*
 
-**Evidence:** 46 local regression tests and 12 synthetic browser states in the December lab record. The paired pilot below includes six real model starts and two forced-stop recoveries. Full live acceptance and public end-to-end reproducibility of the private system remain open.
+**Evidence:** 46 local regression tests and 12 synthetic browser states in the December lab record. The paired pilot below includes six real model starts and two forced-stop recoveries. The public execution guard now includes actual V4 source and nine original tests. Full live acceptance and public end-to-end reproducibility of the private system remain open.
 
 Python · JavaScript · HTML/CSS · Codex · versioned evidence
 
@@ -90,6 +90,10 @@ FastAPI · Pydantic · SQLAlchemy · Alembic · React · TypeScript
 ---
 
 ## Public code & experiments
+
+### [Harness V4 Execution Guard — actual source](https://github.com/ihatemyggff-sys/agent-output-verification/tree/main/harness-guard)
+
+The original execution boundary extracted from V4: strict tool-result validation, host-owned authorization, durable reservations, independent effect checks and controlled recovery. Nine original regression tests passed from a fresh public clone; malformed responses were blocked and abrupt interruption followed by recovery produced one recorded effect. No model or credentials required. [Source, test receipt and provenance](https://github.com/ihatemyggff-sys/agent-output-verification/tree/main/harness-guard).
 
 ### [Agent Output Verification](https://github.com/ihatemyggff-sys/agent-output-verification)
 
