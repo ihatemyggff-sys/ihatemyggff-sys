@@ -45,6 +45,16 @@ In a local run on Python 3.12, all **nine** possible allocations passed the tota
 | Mug count supplied as text | Rejected. The report had an invalid type. |
 | Order line ID repeated in the source | Stopped. The order itself was invalid. |
 
+## Run the public example
+
+The portfolio now includes a [standalone Python reference implementation](https://github.com/ihatemyggff-sys/agent-output-verification) of this same synthetic scenario. It has no third-party dependencies.
+
+- [Source](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/verify.py)
+- [Regression tests](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/tests/test_verify.py)
+- [Recorded terminal output](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/demo.txt)
+
+A fresh clone of the published repository passed all 11 test methods on Python 3.9.6, including the nine possible allocations, invalid source, malformed report and exit-status checks. This is a new reproducible implementation of the documented case, not an extract of private Harness code.
+
 ## Current limitations
 
 The reports are synthetic test cases. The experiment measures one deterministic check on structured counts. It gives no estimate of how often a live model would make these mistakes. A wrong order that passes the input checks would still produce a wrong reference.
