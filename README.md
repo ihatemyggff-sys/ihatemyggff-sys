@@ -28,4 +28,12 @@ The demo covers three areas.
 
 I like failure reports that tell someone what to do next. If a quantity is wrong, show the item, the expected count and the reported count. If the source is unreliable, stop and say why.
 
-**Open to remote work and relocation** for applied AI, automation and product engineering roles in the US and Europe.
+## Selected projects
+
+| Project | What I worked on | Stage |
+| --- | --- | --- |
+| [Engineering Harness and Agent City](cases/engineering-harness.md) | Separating an agent handoff from a verified result | Local V4 candidate |
+| [GRB AI Company](cases/grb-ai-company.md) | Keeping order and inventory decisions under owner control | Release candidate |
+| [GRB Digital Archive](cases/grb-digital-archive.md) | Giving desktop and mobile visitors the same five destinations | Static prototype |
+
+**Open to remote work and relocation** for applied AI, automation and product engineering roles.
