@@ -14,7 +14,9 @@ A dependency-free Python quality gate for a structured agent report. The report'
 
 `Python 3.9+` · `JSON` · `unittest` · `CLI`
 
-**11 test methods passed in a fresh clone**. Of nine same-total allocations, only one is accepted. No API keys or model needed.
+[![Verification](https://github.com/ihatemyggff-sys/agent-output-verification/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ihatemyggff-sys/agent-output-verification/actions/workflows/verify.yml)
+
+**11 test methods passed in a fresh clone and on GitHub Actions**. Of nine same-total allocations, only one is accepted. No API keys or model needed.
 
 ```sh
 git clone https://github.com/ihatemyggff-sys/agent-output-verification.git
@@ -23,7 +25,7 @@ python3 verify.py examples/order.json examples/wrong.json
 python3 -m unittest discover -s tests -v
 ```
 
-[Source code](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/verify.py) · [Tests](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/tests/test_verify.py) · [Actual terminal output](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/demo.txt) · [Case study](cases/agent-output-verification.md)
+[Source code](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/verify.py) · [Tests](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/tests/test_verify.py) · [CI logs](https://github.com/ihatemyggff-sys/agent-output-verification/actions/runs/51789365673) · [Actual terminal output](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/demo.txt) · [Case study](cases/agent-output-verification.md)
 
 ## Selected engineering projects
 
