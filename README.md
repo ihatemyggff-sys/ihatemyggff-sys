@@ -1,39 +1,82 @@
-# Valeriy Gareev
+<div align="center">
+
+# GRB / VALERIY GAREEV
 
 **Applied AI & Automation Engineer**
 
-I'm Valeriy (GRB). I focus on AI agent infrastructure, especially the point where a model's answer triggers an action. How do you catch a plausible mistake before it reaches a customer?
+AI agent infrastructure · Business workflow automation · Product engineering
 
-## Selected Engineering Projects
+I design AI workflows that turn model output into verifiable actions.
 
-### [When the total is right and the order is wrong](https://github.com/ihatemyggff-sys/ihatemyggff-sys/blob/main/cases/agent-output-verification.md)
+**Open to remote work and relocation**
 
-A sample order calls for **5 mugs and 3 pens**. The proposed summary says **4 mugs and 4 pens**. A check on the total would let the wrong order through.
+[Engineering Harness](cases/engineering-harness.md) · [AI Company](cases/grb-ai-company.md) · [Digital Archive](cases/grb-digital-archive.md) · [Agent Verification](cases/agent-output-verification.md)
 
-In this Python demo, all nine ways to split eight units between two products pass a total-only check. Comparing each product with the order catches all eight incorrect splits.
+</div>
 
-## Engineering Experience
+[![Agent City — a pixel-art map of the Engineering Harness's agent workflow](cases/media/agent-city.png)](cases/engineering-harness.md)
 
-In this project, I set the scope for a local verification tool and used Codex to implement and test it. The tool distinguishes a bad report from bad source data. If an order line appears twice, rerunning the agent won't fix the input.
+*Agent City · Original frame from a synthetic rendering test of my local Engineering Harness.*
 
-## Verified Technical Skills
+## Selected work
 
-The demo covers three areas.
+### 01 / Engineering Harness V4 & Agent City
 
-- **AI evaluation** · Constructing counterexamples and checking structured outputs against source data.
-- **Python and JSON** · Validating types, reconciling quantities and returning machine-readable decisions.
-- **Test design** · Using a known-good result, deliberate errors and an exhaustive test over a small input space.
+**Engineering infrastructure for AI-assisted development.**
 
-## Engineering Philosophy
+I define task contracts, coordinate agent handoffs, and separate a worker's completion from a verified outcome. Agent City visualizes the workflow; the underlying checks record which revision and requirements were tested.
 
-I like failure reports that tell someone what to do next. If a quantity is wrong, show the item, the expected count and the reported count. If the source is unreliable, stop and say why.
+**46 regression tests** · **12 synthetic browser states** in the December lab record. Live acceptance remains open.
 
-## Selected projects
+[Read the case study →](cases/engineering-harness.md)
 
-| Project | What I worked on | Stage |
-| --- | --- | --- |
-| [Engineering Harness and Agent City](cases/engineering-harness.md) | Separating an agent handoff from a verified result | Local V4 candidate |
-| [GRB AI Company](cases/grb-ai-company.md) | Keeping order and inventory decisions under owner control | Release candidate |
-| [GRB Digital Archive](cases/grb-digital-archive.md) | Giving desktop and mobile visitors the same five destinations | Static prototype |
+---
 
-**Open to remote work and relocation** for applied AI, automation and product engineering roles.
+### 02 / GRB AI Company
+
+**An AI-assisted operations workspace.**
+
+Orders, inventory and production share explicit workflow rules. I defined approval boundaries and failure cases so that a rejected action leaves the previous record intact.
+
+**9 workflows** · **133 explicit state transitions** confirmed by static checks of the local release candidate.
+
+[Read the case study →](cases/grb-ai-company.md)
+
+---
+
+### 03 / GRB Digital Archive
+
+**A visual web prototype with a deliberately simple interaction model.**
+
+I designed a brief for desktop and mobile navigation around five shared destinations, with clear return controls and accessible focus.
+
+**10 navigation links** · **5 matching panels** confirmed in the HTML. Physical-phone behavior remains unverified.
+
+[Read the case study →](cases/grb-digital-archive.md)
+
+---
+
+### 04 / Agent Output Verification
+
+**When the total is right and the order is wrong.**
+
+A valid JSON report can match the total and still assign the wrong quantities to individual products. I scoped a deterministic verifier and used Codex to implement and test it.
+
+**9 synthetic allocations tested** · **8 incorrect allocations rejected**, one accepted.
+
+[Read the case study →](cases/agent-output-verification.md)
+
+## How I work
+
+- **Define the outcome:** requirements, acceptance criteria and failure cases.
+- **Build with AI:** scope implementation and coordinate coding agents and existing tools.
+- **Verify independently:** check results against source data, versions and reproducible evidence.
+- **Preserve control:** clear authorization boundaries, safe retries and handoff.
+
+My work spans AI evaluation, structured data validation (Python / JSON), workflow design, test design, and AI-assisted product development. I use AI to implement and iterate, and I distinguish verified results from assumptions and plans.
+
+## Let's build something useful
+
+Interested in applied AI engineering, automation, agent infrastructure and product engineering roles.
+
+Open to remote work and relocation. The projects above are documented case studies; private source code and business data are not included in this public profile.
