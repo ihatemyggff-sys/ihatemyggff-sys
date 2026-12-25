@@ -6,6 +6,16 @@ My role was to define what counts as an accepted result and how to verify it. Tw
 
 Engineering Harness links requirements to checks and records the inputs used for each run. Agent City is its read-only view. A handoff moves work between offices. The review result comes from a separate check.
 
+## Implementation and failure modes
+
+The local system uses Python for contract checks, resource tracking, routing, telemetry and publishing check receipts. The Command Center uses JavaScript, HTML and CSS; browser regression scenarios run independently of the gate runner.
+
+One concrete defect was that a reader could observe an empty or incomplete gate receipt while a check was writing it. A previous successful receipt could also be mistaken for a current result after a source change. The fix validates the payload and exit status, binds the result to the tested version, and publishes with atomic file replacement. Interrupted runs keep the previous receipt as history without presenting it as a new pass.
+
+The local regression suite explicitly checks malformed JSON, exit-status mismatch, changing inputs while a check runs, stale receipts, injected publication faults and interrupted concurrent runs. These are engineering checks, not a measure of model accuracy.
+
+For an independently runnable illustration of the verification principle, see the [public Agent Output Verification example](https://github.com/ihatemyggff-sys/agent-output-verification). It is a standalone synthetic demo, not the private Harness source.
+
 ![Agent City test scene with a central office, eight specialist offices and a road connecting them](media/agent-city.png)
 
 *Original frame from a synthetic rendering test. The office map illustrates the interface. The checks below cover behavior.*
