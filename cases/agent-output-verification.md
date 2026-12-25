@@ -6,13 +6,13 @@
 
 Suppose an agent summarizes order lines for a packing team. The report is valid JSON and the total matches the order. Can the team safely pack the items?
 
-| Product | Ordered | Reported | Difference |
-| --- | ---: | ---: | ---: |
-| Mugs | 5 | 4 | 1 short |
-| Pens | 3 | 4 | 1 extra |
-| **Total** | **8** | **8** | **0** |
+| Item | Order | Report |
+| --- | ---: | ---: |
+| Mugs | 5 | 4 |
+| Pens | 3 | 4 |
+| **Total** | **8** | **8** |
 
-The two errors cancel out. A total-only check would approve the wrong shipment.
+One mug is missing and there's an extra pen. The two errors cancel out, so a total-only check would approve the wrong shipment.
 
 ## My contribution
 
