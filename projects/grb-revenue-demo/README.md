@@ -2,6 +2,12 @@
 
 A local, synthetic example of a freelance project pipeline: two independent job adapters, explicit approval, stable order IDs, isolated outputs, read-only verification and a compact revenue dashboard. No customer data, credentials, paid services, marketplace accounts, or payment processing is included.
 
+## Command Center
+
+[![Desktop dashboard with fictional orders and international market states](command-center/demo-evidence/demo-1440.png)](command-center/demo-evidence/demo-1440.png)
+
+*Actual local browser screenshot of the demo dataset. [Mobile view](command-center/demo-evidence/demo-390.png).*
+
 ## Try it locally
 
 Requirements: Python 3.9+ on macOS/Linux, with the pinned openpyxl package. Create your own isolated virtual environment.
