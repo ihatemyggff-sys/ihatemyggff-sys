@@ -1,0 +1,87 @@
+{
+  "schema": "grb-revenue",
+  "version": 1,
+  "mode": "demo",
+  "source": "Синтетический пример",
+  "as_of": "2026-12-25T13:00:00Z",
+  "deadline": "2026-12-30",
+  "goal": 30000000,
+  "cash": 2200000,
+  "settled": 1700000,
+  "profit": 1250000,
+  "debt": 800000,
+  "unknown": 1,
+  "funnel": [
+    5,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "slots": [
+    null,
+    null
+  ],
+  "actions": [
+    {
+      "title": "Уточнить срок оплаты этапа",
+      "due": "2026-12-26",
+      "blocker": "Срок подтверждения зависит от заказчика"
+    }
+  ],
+  "orders": [
+    {
+      "id": "demo-integration",
+      "title": "Интеграция первого этапа",
+      "permitted": true,
+      "channel": "Direct Email",
+      "channel_verified": true,
+      "stage": "approved",
+      "stage_minor": 3500000,
+      "cost_minor": 1100000,
+      "hours": 8,
+      "payment_due": "2026-12-27",
+      "expires": "2026-12-28",
+      "scope": 2,
+      "approved_scope": 2,
+      "sent": true,
+      "sent_evidence": true
+    },
+    {
+      "id": "demo-report",
+      "title": "Проверка выгрузки",
+      "permitted": true,
+      "channel": "Gmail",
+      "channel_verified": true,
+      "stage": "ready",
+      "stage_minor": 2400000,
+      "cost_minor": 800000,
+      "hours": 4,
+      "payment_due": "2026-12-28",
+      "expires": "2026-12-29",
+      "scope": 3,
+      "approved_scope": 2,
+      "sent": true,
+      "sent_evidence": false
+    },
+    {
+      "id": "demo-unknown",
+      "title": "Разбор документации",
+      "permitted": true,
+      "channel": null,
+      "channel_verified": false,
+      "stage": "lead",
+      "stage_minor": null,
+      "cost_minor": null,
+      "hours": null,
+      "payment_due": null,
+      "expires": "2026-12-29",
+      "scope": null,
+      "approved_scope": null,
+      "sent": false,
+      "sent_evidence": false
+    }
+  ]
+}

@@ -27,6 +27,16 @@ python3 -m unittest discover -s tests -v
 
 [Source code](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/verify.py) · [Tests](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/tests/test_verify.py) · [CI logs](https://github.com/ihatemyggff-sys/agent-output-verification/actions/runs/51789365673) · [Actual terminal output](https://github.com/ihatemyggff-sys/agent-output-verification/blob/main/demo.txt) · [Case study](cases/agent-output-verification.md)
 
+### [Real agent benchmark](https://github.com/ihatemyggff-sys/agent-output-verification/tree/main/benchmark)
+
+Six actual model starts on three pinned upstream issues, two forced-stop and same-session recoveries, and independent protected tests. Both arms earned 2/3 patch passes; the Harness receipt recorded a real false-success claim as FAIL. This pilot does not establish a performance advantage. [Results, event-log replay and reproduction](https://github.com/ihatemyggff-sys/agent-output-verification/tree/main/benchmark).
+
+### [GRB Revenue — runnable demo](projects/grb-revenue-demo)
+
+Two parallel synthetic delivery jobs (XLSX and HTTP/SQLite), coordinator recovery, stable job IDs and a read-only dashboard with international currency and eligibility states. 11 Python tests and local recovery smoke passed. No real customer data or transactions are included.
+
+[Run the code](projects/grb-revenue-demo) · [Desktop demo](projects/grb-revenue-demo/command-center/demo-evidence/demo-1440.png)
+
 ## Selected engineering projects
 
 ### Engineering Harness V4 & Agent City

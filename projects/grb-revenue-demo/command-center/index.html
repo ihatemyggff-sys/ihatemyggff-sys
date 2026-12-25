@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>GRB Revenue — командный центр</title><link rel="stylesheet" href="style.css"><script defer src="money.js"></script><script defer src="international.js"></script><script defer src="app.js"></script></head>
+<body><header><div class="brand"><span class="mark" aria-hidden="true">GR</span><strong>GRB Revenue</strong></div><div class="controls"><label class="button">Открыть снимок<input id="file" type="file" accept=".json,application/json"></label><button id="demo">Демо</button></div></header>
+<main><div class="intro"><div><p class="eyebrow">УФА · КОММЕРЧЕСКИЕ ОПЕРАЦИИ</p><h1>Командный центр</h1></div><p id="fresh" role="status"></p></div>
+<p id="actual-reference" class="muted" hidden></p><section id="metrics" class="metrics" aria-label="Финансы"></section>
+<section class="panel"><div class="heading"><h2>Воронка продаж</h2><span>Подтверждённые события</span></div><div id="funnel" class="funnel"></div></section>
+<div class="columns"><section class="panel"><div class="heading"><h2>Очередь заказов</h2><span>Приоритет по оплате</span></div><div id="orders"></div></section>
+<div class="side"><section class="panel"><div class="heading"><h2>Рабочие слоты</h2><span>2 места</span></div><div id="slots"></div><div class="demo-ledger"><label class="button">Открыть снимок пилота<input id="pilot" type="file" accept=".json,application/json"></label><p id="pilot-status" role="status"></p></div></section>
+<section class="panel"><h2>Действия и блокеры</h2><div id="actions"></div></section></div></div>
+<section class="panel"><div class="heading"><h2>Международные рынки</h2><span>Допуск и выплаты</span></div><div id="international"></div></section><footer>Только чтение · Дедлайны по Уфе · Денежные данные в копейках</footer></main></body></html>
