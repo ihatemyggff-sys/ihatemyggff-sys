@@ -37,7 +37,7 @@ Python contract and gate checks; JavaScript/HTML/CSS observability interface. A 
 
 December lab record: 46 regression tests and 12 synthetic browser states. Live acceptance remains open. The source of the full system is private.
 
-[Architecture, failure mode and evidence →](cases/engineering-harness.md)
+[Watch the 63-second verification demo →](https://github.com/ihatemyggff-sys/ihatemyggff-sys/blob/main/cases/media/harness-verification-demo.webm) · [Architecture, failure mode and evidence →](cases/engineering-harness.md)
 
 ### GRB AI Company
 
