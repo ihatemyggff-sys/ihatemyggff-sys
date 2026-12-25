@@ -56,6 +56,4 @@ Current documented version: v1.0.0-rc1, pending final owner acceptance. Private 
 - Validate structured output against independent source data.
 - Preserve authorization boundaries, versioned evidence, safe retries and handoffs.
 
-[Other work: GRB Digital Archive](cases/grb-digital-archive.md) · visual web prototype, not a production claim.
-
 Interested in applied AI engineering, workflow automation, agent infrastructure and product engineering.
